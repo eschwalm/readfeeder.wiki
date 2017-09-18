@@ -30,8 +30,7 @@
 * State: feeds
 * Components:
     * FeedIndexItem
-* State: feeds[:id], articles[:id], ui
-
+        * State: feeds[:id], articles[:id], ui
 
 * FeedShowContainer + FeedShow
 * Route: /#/category/feed[:name]
@@ -47,7 +46,7 @@
 * Route: /#/board/board[:id]
 * State: articles[:id]
 
-* ReadLater
+### ReadLater
 * ReadLaterContainer
 * Route: /#/saved
 * State: articles[:id]
