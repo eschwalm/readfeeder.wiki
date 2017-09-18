@@ -17,14 +17,14 @@
 * CollectionIndexButtons
 * BoardIndexButtons
 
-##MainPage
+## MainPage
 
-###Collections
+### Collections
  * Collections
     * Collection
        * CollectionIndexItem
 
-###Feeds
+### Feeds
 * FeedIndexContainer + FeedIndex
 * Route: /#/all
 * State: feeds
@@ -32,16 +32,17 @@
     * FeedIndexItem
 * State: feeds[:id], articles[:id], ui
 
+
 * FeedShowContainer + FeedShow
 * Route: /#/category/feed[:name]
 * State: feeds[:id], articles[:id], ui
 
-###Session
+### Session
 * SessionFormContainer + SessionForm
 * Route: /#/login and /#/signup
 * State: errors.login
 
-###Boards
+### Boards
 * BoardsContainer + BoardsIndexItem
 * Route: /#/board/board[:id]
 * State: articles[:id]
